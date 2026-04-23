@@ -1,6 +1,6 @@
-# 🍉 Project Citrullus: The Kinetic Watermelon
+# 🍉 Project Watermelon
 
-An Awwwards-level scrollytelling experience built with **Next.js 14**, **Framer Motion**, and **HTML5 Canvas**. This project treats an organic object with the precision of a luxury tech product, featuring a 120-frame scroll-linked image sequence of a watermelon falling, rotating, and bursting in high-fidelity slow motion.
+An Awwwards-level scrollytelling experience built with **React.JS**, **Framer Motion**, and **HTML5 Canvas**. This project treats an organic object with the precision of a luxury tech product, featuring a 120-frame scroll-linked image sequence of a watermelon falling, rotating, and bursting in high-fidelity slow motion.
 
 ## 🚀 Experience the Precision
 - **Seamless Void:** Visuals blended perfectly with a `#050505` background for a floating effect.
@@ -9,17 +9,12 @@ An Awwwards-level scrollytelling experience built with **Next.js 14**, **Framer 
 - **High Performance:** Preloaded WebP sequences with a custom luxury loading UI.
 
 ## 🛠 Tech Stack
-- **Framework:** Next.js 14 (App Router)
+- **Framework:** React.js 14 
 - **Animation:** Framer Motion
 - **Styling:** Tailwind CSS
 - **Engine:** HTML5 Canvas API
 - **Language:** TypeScript
 
-## 📂 Project Structure
-- `/app/page.tsx`: The main layout and scrollytelling orchestration.
-- `/components/WatermelonCanvas.tsx`: The high-performance canvas engine.
-- `/app/globals.css`: Custom luxury scrollbars and typography base.
-- `/public/sequence/`: Directory for `frame_0.webp` through `frame_119.webp`.
 
 ## 🎨 Visual Direction
 - **Typography:** Inter / SF Pro (Heavy tracking for subtitles, tight for headings).
