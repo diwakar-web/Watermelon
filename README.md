@@ -1,16 +1,37 @@
-# React + Vite
+# 🍉 Project Citrullus: The Kinetic Watermelon
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+An Awwwards-level scrollytelling experience built with **Next.js 14**, **Framer Motion**, and **HTML5 Canvas**. This project treats an organic object with the precision of a luxury tech product, featuring a 120-frame scroll-linked image sequence of a watermelon falling, rotating, and bursting in high-fidelity slow motion.
 
-Currently, two official plugins are available:
+## 🚀 Experience the Precision
+- **Seamless Void:** Visuals blended perfectly with a `#050505` background for a floating effect.
+- **Buttery Smooth:** `useSpring` interpolation ensures zero-jitter frame scrubbing.
+- **Cinematic Beats:** Text overlays synchronized with the physics of the fall and impact.
+- **High Performance:** Preloaded WebP sequences with a custom luxury loading UI.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## 🛠 Tech Stack
+- **Framework:** Next.js 14 (App Router)
+- **Animation:** Framer Motion
+- **Styling:** Tailwind CSS
+- **Engine:** HTML5 Canvas API
+- **Language:** TypeScript
 
-## React Compiler
+## 📂 Project Structure
+- `/app/page.tsx`: The main layout and scrollytelling orchestration.
+- `/components/WatermelonCanvas.tsx`: The high-performance canvas engine.
+- `/app/globals.css`: Custom luxury scrollbars and typography base.
+- `/public/sequence/`: Directory for `frame_0.webp` through `frame_119.webp`.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## 🎨 Visual Direction
+- **Typography:** Inter / SF Pro (Heavy tracking for subtitles, tight for headings).
+- **Colors:** - Background: `#050505`
+  - Accents: `text-white/90` (Headings), `text-white/60` (Body)
+- **Feel:** Minimalist, Industrial, Luxury.
 
-## Expanding the ESLint configuration
+## 🏁 Getting Started
+1. **Clone the repo:** `git clone https://github.com/your-username/project-citrullus.git`
+2. **Install dependencies:** `npm install`
+3. **Add Assets:** Place your 120-frame image sequence in `/public/sequence/` named `frame_N.webp`.
+4. **Run Dev:** `npm run dev`
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+---
+*Developed by Diwakar Nagar | Inspired by the intersection of nature and engineering.*
