@@ -13,7 +13,7 @@ An Awwwards-level scrollytelling experience built with **React.JS**, **Framer Mo
 - **Animation:** Framer Motion
 - **Styling:** Tailwind CSS
 - **Engine:** HTML5 Canvas API
-- **Language:** TypeScript
+- **Language:** Javascript
 
 
 ## 🎨 Visual Direction
